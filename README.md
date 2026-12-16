@@ -1,7 +1,9 @@
 
-<img src="images/capa_artigo.png" alt="Capa do artigo sobre como dados ajudam no dia a dia" width="600">
+<p align="center">
+  <img src="images/capa_artigo.png" alt="Capa do artigo sobre como dados ajudam no dia a dia" width="600">
+</p>
 
-# Como os dados ajudam no nosso dia a dia? 🌌
+<h1 align="center">🌌 Como os dados ajudam no nosso dia a dia?</h1>
 
 ### 📒 Descrição
 Este é um pequeno artigo que explora a importância dos dados no nosso dia a dia e como são muito utilizados sem ao menos nos darmos conta.
