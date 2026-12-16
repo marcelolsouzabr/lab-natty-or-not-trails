@@ -1,3 +1,4 @@
+
 <img src="images/capa_artigo.png" alt="Capa do artigo sobre como dados ajudam no dia a dia" width="600">
 
 # Como os dados ajudam no nosso dia a dia? 🌌
